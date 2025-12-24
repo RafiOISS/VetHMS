@@ -1,0 +1,2 @@
+DR001|A001|D002|Medicine 1|55.00|1
+DR002|A002|D002|Paracetamol|52.00|1

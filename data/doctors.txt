@@ -1,0 +1,3 @@
+D001|Doctor1|Doctor1|0
+D002|Doctor2|Pet|1
+D003|DO3|DO3|1
